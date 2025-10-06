@@ -1,0 +1,14 @@
+{
+  "appTitle": "My Landing Page",
+  "welcome": "Welcome to Our Landing Page",
+  "description": "This is a simple landing page that supports English and Bengali translations. Toggle the language to see it in action.",
+  "getStarted": "Get Started",
+  "features": "Features",
+  "feature1.title": "Feature 1",
+  "feature1.description": "Description of the first feature in English.",
+  "feature2.title": "Feature 2",
+  "feature2.description": "Description of the second feature in English.",
+  "feature3.title": "Feature 3",
+  "feature3.description": "Description of the third feature in English.",
+  "footer": "© 2025 My Landing Page. All rights reserved."
+}

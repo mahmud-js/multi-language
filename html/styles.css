@@ -1,0 +1,9 @@
+ body {
+    font-family: Arial, sans-serif; 
+    text-align:center; margin:40px;
+}
+.lang-btn {
+    margin:6px;
+    padding:8px 14px;
+    cursor:pointer;
+}
